@@ -13,6 +13,10 @@
         {
             "type": "vcs",
             "url": "https://github.com/edvardskrumins/content-module.git"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/edvardskrumins/helper-module.git"
         }
     ],
     "require": {
@@ -21,6 +25,7 @@
         "laravel/octane": "^2.0",
         "laravel/tinker": "^2.10.1",
         "vladimir-yuldashev/laravel-queue-rabbitmq": "^14.4",
+        "tet-ott/helper-module": "dev-main",
         "tet-ott/analytics-module": "dev-main",
         "tet-ott/content-module": "dev-main"
     },
