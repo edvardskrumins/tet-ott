@@ -6364,12 +6364,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/edvardskrumins/analytics-module.git",
-                "reference": "8cbd0184ed3247e0ba3defc0f2ed18a33cc28430"
+                "reference": "45a8df957842eae527e0044b2b7fb5579916b772"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/edvardskrumins/analytics-module/zipball/8cbd0184ed3247e0ba3defc0f2ed18a33cc28430",
-                "reference": "8cbd0184ed3247e0ba3defc0f2ed18a33cc28430",
+                "url": "https://api.github.com/repos/edvardskrumins/analytics-module/zipball/45a8df957842eae527e0044b2b7fb5579916b772",
+                "reference": "45a8df957842eae527e0044b2b7fb5579916b772",
                 "shasum": ""
             },
             "require": {
@@ -6460,7 +6460,7 @@
                 "source": "https://github.com/edvardskrumins/analytics-module/tree/main",
                 "issues": "https://github.com/edvardskrumins/analytics-module/issues"
             },
-            "time": "2025-12-16T02:43:11+00:00"
+            "time": "2025-12-16T12:14:33+00:00"
         },
         {
             "name": "tet-ott/content-module",
@@ -6468,19 +6468,20 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/edvardskrumins/content-module.git",
-                "reference": "1acb0762f373168091cc174b8c5c00089c1d9b67"
+                "reference": "e04ace39260f1c8ef7663ea390a67f89faec0fe8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/edvardskrumins/content-module/zipball/1acb0762f373168091cc174b8c5c00089c1d9b67",
-                "reference": "1acb0762f373168091cc174b8c5c00089c1d9b67",
+                "url": "https://api.github.com/repos/edvardskrumins/content-module/zipball/e04ace39260f1c8ef7663ea390a67f89faec0fe8",
+                "reference": "e04ace39260f1c8ef7663ea390a67f89faec0fe8",
                 "shasum": ""
             },
             "require": {
                 "laravel/framework": "^12.0",
                 "laravel/octane": "^2.0",
                 "laravel/tinker": "^2.10.1",
-                "php": "^8.2"
+                "php": "^8.2",
+                "tet-ott/helper-module": "dev-main"
             },
             "require-dev": {
                 "fakerphp/faker": "^1.23",
@@ -6554,20 +6555,15 @@
             "license": [
                 "MIT"
             ],
-            "description": "Content Management Module for OTT platform - manages videos, series, genres, and metadata",
+            "description": "Content Management Module for OTT platform",
             "keywords": [
-                "content",
-                "laravel",
-                "ott",
-                "package",
-                "streaming",
-                "video"
+                "laravel"
             ],
             "support": {
                 "source": "https://github.com/edvardskrumins/content-module/tree/main",
                 "issues": "https://github.com/edvardskrumins/content-module/issues"
             },
-            "time": "2025-12-15T21:45:42+00:00"
+            "time": "2025-12-16T12:15:29+00:00"
         },
         {
             "name": "tet-ott/helper-module",
@@ -6575,12 +6571,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/edvardskrumins/helper-module.git",
-                "reference": "5fcd6670508f4fd2f06e7094d41b151411dc4c5e"
+                "reference": "2a7f92ba8bd654e6b504bf3781bf347ad7a96f9b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/edvardskrumins/helper-module/zipball/5fcd6670508f4fd2f06e7094d41b151411dc4c5e",
-                "reference": "5fcd6670508f4fd2f06e7094d41b151411dc4c5e",
+                "url": "https://api.github.com/repos/edvardskrumins/helper-module/zipball/2a7f92ba8bd654e6b504bf3781bf347ad7a96f9b",
+                "reference": "2a7f92ba8bd654e6b504bf3781bf347ad7a96f9b",
                 "shasum": ""
             },
             "require": {
@@ -6672,7 +6668,7 @@
                 "source": "https://github.com/edvardskrumins/helper-module/tree/main",
                 "issues": "https://github.com/edvardskrumins/helper-module/issues"
             },
-            "time": "2025-12-16T01:01:01+00:00"
+            "time": "2025-12-16T12:15:54+00:00"
         },
         {
             "name": "tijsverkoyen/css-to-inline-styles",
