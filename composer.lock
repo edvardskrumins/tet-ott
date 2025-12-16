@@ -6364,12 +6364,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/edvardskrumins/analytics-module.git",
-                "reference": "45a8df957842eae527e0044b2b7fb5579916b772"
+                "reference": "d2cf779761f5d62ab52aec10b498b3b08904f506"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/edvardskrumins/analytics-module/zipball/45a8df957842eae527e0044b2b7fb5579916b772",
-                "reference": "45a8df957842eae527e0044b2b7fb5579916b772",
+                "url": "https://api.github.com/repos/edvardskrumins/analytics-module/zipball/d2cf779761f5d62ab52aec10b498b3b08904f506",
+                "reference": "d2cf779761f5d62ab52aec10b498b3b08904f506",
                 "shasum": ""
             },
             "require": {
@@ -6460,7 +6460,7 @@
                 "source": "https://github.com/edvardskrumins/analytics-module/tree/main",
                 "issues": "https://github.com/edvardskrumins/analytics-module/issues"
             },
-            "time": "2025-12-16T12:14:33+00:00"
+            "time": "2025-12-16T14:10:01+00:00"
         },
         {
             "name": "tet-ott/content-module",
@@ -6468,12 +6468,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/edvardskrumins/content-module.git",
-                "reference": "e04ace39260f1c8ef7663ea390a67f89faec0fe8"
+                "reference": "b9426e00b189beb91c3517a7e1d3e2b2b1493cd6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/edvardskrumins/content-module/zipball/e04ace39260f1c8ef7663ea390a67f89faec0fe8",
-                "reference": "e04ace39260f1c8ef7663ea390a67f89faec0fe8",
+                "url": "https://api.github.com/repos/edvardskrumins/content-module/zipball/b9426e00b189beb91c3517a7e1d3e2b2b1493cd6",
+                "reference": "b9426e00b189beb91c3517a7e1d3e2b2b1493cd6",
                 "shasum": ""
             },
             "require": {
@@ -6563,7 +6563,7 @@
                 "source": "https://github.com/edvardskrumins/content-module/tree/main",
                 "issues": "https://github.com/edvardskrumins/content-module/issues"
             },
-            "time": "2025-12-16T12:15:29+00:00"
+            "time": "2025-12-16T12:31:07+00:00"
         },
         {
             "name": "tet-ott/helper-module",
@@ -6571,12 +6571,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/edvardskrumins/helper-module.git",
-                "reference": "2a7f92ba8bd654e6b504bf3781bf347ad7a96f9b"
+                "reference": "b90cf50e8c49a4bf341c8c33dd94fd0290ac0079"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/edvardskrumins/helper-module/zipball/2a7f92ba8bd654e6b504bf3781bf347ad7a96f9b",
-                "reference": "2a7f92ba8bd654e6b504bf3781bf347ad7a96f9b",
+                "url": "https://api.github.com/repos/edvardskrumins/helper-module/zipball/b90cf50e8c49a4bf341c8c33dd94fd0290ac0079",
+                "reference": "b90cf50e8c49a4bf341c8c33dd94fd0290ac0079",
                 "shasum": ""
             },
             "require": {
@@ -6668,7 +6668,7 @@
                 "source": "https://github.com/edvardskrumins/helper-module/tree/main",
                 "issues": "https://github.com/edvardskrumins/helper-module/issues"
             },
-            "time": "2025-12-16T12:15:54+00:00"
+            "time": "2025-12-16T14:10:31+00:00"
         },
         {
             "name": "tijsverkoyen/css-to-inline-styles",
